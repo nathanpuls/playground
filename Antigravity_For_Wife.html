@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Antigravity | For You</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #fdfcfb;
+            color: #4a4a4a;
+        }
+
+        .pastel-blue {
+            background-color: #dbeafe;
+        }
+
+        .pastel-pink {
+            background-color: #fce7f3;
+        }
+
+        .pastel-yellow {
+            background-color: #fef3c7;
+        }
+
+        .pastel-green {
+            background-color: #d1fae5;
+        }
+
+        .card {
+            transition: transform 0.2s, box-shadow 0.2s;
+            background: white;
+            border: 1px solid #f3f4f6;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+
+        .example-box {
+            background: #f9fafb;
+            border-radius: 12px;
+            padding: 20px;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate-fade {
+            animation: fadeIn 0.8s ease forwards;
+        }
+    </style>
+</head>
+
+<body class="p-4 md:p-8">
+    <div class="max-w-5xl mx-auto">
+        <!-- Hero -->
+        <header class="py-20 text-center animate-fade">
+            <h1 class="text-5xl md:text-6xl font-bold text-gray-900 mb-6 tracking-tight">
+                Actually useful. <br>
+                <span class="text-purple-500">Not just another app.</span>
+            </h1>
+            <p class="text-xl text-gray-500 max-w-2xl mx-auto mb-10">
+                Antigravity understands your life as an FNP, creator, and mom.
+                Here is exactly how it works for you—today.
+            </p>
+        </header>
+
+        <!-- Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 py-10">
+            <!-- Clinical -->
+            <div class="card p-8 rounded-3xl animate-fade" style="animation-delay: 0.1s">
+                <div class="pastel-blue px-3 py-1 rounded-full text-xs font-bold inline-flex items-center gap-2 mb-6">
+                    <i data-lucide="stethoscope" class="w-3 h-3"></i> CLINICAL WORKFLOW
+                </div>
+                <h3 class="text-2xl font-bold mb-3">Patient Education, Simplified</h3>
+                <p class="text-gray-500 text-sm mb-6">Transforming complex medical jargon into something a patient can
+                    actually use at home.</p>
+                <div class="example-box">
+                    <span class="text-[10px] font-bold text-purple-600 block mb-2 tracking-widest uppercase">The
+                        Prompt</span>
+                    <p class="text-sm italic text-gray-700">"Write a 1-page guide for a newly diagnosed T2DM patient.
+                        Use a 5th-grade reading level, focus on small dietary wins."</p>
+                </div>
+                <div class="mt-6 flex items-start gap-3">
+                    <i data-lucide="check-circle-2" class="text-green-500 w-5 h-5 flex-shrink-0"></i>
+                    <p class="text-sm text-gray-600">Antigravity drafts a clear guide in your clinic's voice, saving you
+                        20 minutes of typing.</p>
+                </div>
+            </div>
+
+            <!-- Household -->
+            <div class="card p-8 rounded-3xl animate-fade" style="animation-delay: 0.2s">
+                <div class="pastel-pink px-3 py-1 rounded-full text-xs font-bold inline-flex items-center gap-2 mb-6">
+                    <i data-lucide="heart" class="w-3 h-3"></i> HOUSEHOLD OPS
+                </div>
+                <h3 class="text-2xl font-bold mb-3">The 'Mental Load' Lifter</h3>
+                <p class="text-gray-500 text-sm mb-6">Taking the thinking out of the logistics that keep our family
+                    running.</p>
+                <div class="example-box">
+                    <span class="text-[10px] font-bold text-purple-600 block mb-2 tracking-widest uppercase">The
+                        Prompt</span>
+                    <p class="text-sm italic text-gray-700">"Check the school menu. Give me 3 lunchbox ideas that use
+                        the leftover rotisserie chicken from Sunday."</p>
+                </div>
+                <div class="mt-6 flex items-start gap-3">
+                    <i data-lucide="check-circle-2" class="text-green-500 w-5 h-5 flex-shrink-0"></i>
+                    <p class="text-sm text-gray-600">It Cross-references your calendar and pantry to give you a grocery
+                        list for exactly what's missing.</p>
+                </div>
+            </div>
+
+            <!-- Cricut -->
+            <div class="card p-8 rounded-3xl animate-fade" style="animation-delay: 0.3s">
+                <div class="pastel-yellow px-3 py-1 rounded-full text-xs font-bold inline-flex items-center gap-2 mb-6">
+                    <i data-lucide="scissors" class="w-3 h-3"></i> CREATIVE PROJECTS
+                </div>
+                <h3 class="text-2xl font-bold mb-3">Cricut Project Prep</h3>
+                <p class="text-gray-500 text-sm mb-6">The technical assistant for your crafts, from measurements to
+                    design.</p>
+                <div class="example-box">
+                    <span class="text-[10px] font-bold text-purple-600 block mb-2 tracking-widest uppercase">The
+                        Prompt</span>
+                    <p class="text-sm italic text-gray-700">"Give me 5 font pairings that are easy to weed, and tell me
+                        the exact width I should set for a 3-inch Yeti name."</p>
+                </div>
+                <div class="mt-6 flex items-start gap-3">
+                    <i data-lucide="check-circle-2" class="text-green-500 w-5 h-5 flex-shrink-0"></i>
+                    <p class="text-sm text-gray-600">Eliminates wasted vinyl by giving you precise specs before you hit
+                        cut.</p>
+                </div>
+            </div>
+
+            <!-- Faith -->
+            <div class="card p-8 rounded-3xl animate-fade" style="animation-delay: 0.4s">
+                <div class="pastel-green px-3 py-1 rounded-full text-xs font-bold inline-flex items-center gap-2 mb-6">
+                    <i data-lucide="church" class="w-3 h-3"></i> SPIRITUAL LIFE
+                </div>
+                <h3 class="text-2xl font-bold mb-3">A Morning Worth Having</h3>
+                <p class="text-gray-500 text-sm mb-6">Making space for your faith even when the house is chaotic.</p>
+                <div class="example-box">
+                    <span class="text-[10px] font-bold text-purple-600 block mb-2 tracking-widest uppercase">The
+                        Prompt</span>
+                    <p class="text-sm italic text-gray-700">"I have 10 minutes. Give me a short devotional on James,
+                        plus a prayer prompt for my patients today."</p>
+                </div>
+                <div class="mt-6 flex items-start gap-3">
+                    <i data-lucide="check-circle-2" class="text-green-500 w-5 h-5 flex-shrink-0"></i>
+                    <p class="text-sm text-gray-600">Curates a focused, meaningful start to your day tailored to your
+                        profession.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <section class="py-20 text-center animate-fade">
+            <div data-lucide="sparkles" class="mx-auto mb-6 text-yellow-500 w-8 h-8"></div>
+            <h2 class="text-3xl font-bold mb-8 italic text-gray-800">
+                "Because you do the work of three people. <br>
+                You deserve a partner that can keep up."
+            </h2>
+            <p class="text-gray-400 text-sm uppercase tracking-widest">Built for the Heart of the Home &bull; 2026</p>
+        </section>
+    </div>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
